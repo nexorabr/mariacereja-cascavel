@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Maria Cereja | Confeitaria e cafeteria em Cascavel</title>
+<meta name="description" content="Bolos decorados, docinhos e sobremesas na casa rosa da Maria Cereja, em Cascavel. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cherry+Swash:wght@400;700&family=Lexend+Deca:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vinho:#4a0f1a;--cereja:#b3202c;--rosa:#f3bcc6;--oliva:#8a8b4a;--creme:#fff5ec;--tinta:#3a1218;--m:22px}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;font-family:'Lexend Deca',sans-serif;color:var(--tinta);background:var(--creme);line-height:1.6;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Cherry Swash',serif;font-weight:700;line-height:1.1;margin:0}
+section{padding:72px var(--m)}
+.w{max-width:1120px;margin:0 auto}
+.btn{display:inline-block;background:var(--cereja);color:#fff;padding:16px 26px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.02em}
+.btn.alt{background:var(--rosa);color:var(--vinho)}
+.rot{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--cereja);margin:0 0 14px}
+.esc .rot,.ped .rot{color:var(--rosa)}
+/* barra */
+nav{position:sticky;top:0;z-index:20;background:var(--vinho);display:flex;justify-content:space-between;align-items:center;padding:12px var(--m)}
+nav b{font-family:'Cherry Swash';color:var(--rosa);font-size:1.25rem}
+nav a.btn{padding:9px 16px;font-size:.85rem}
+/* topo */
+.topo{background:var(--vinho);color:var(--creme);padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.topo .tx{padding:44px var(--m) 64px;position:relative}
+.topo h1{font-size:clamp(2.5rem,11vw,4.6rem);color:#fff}
+.topo h1 em{font-style:normal;color:var(--rosa)}
+.topo p{max-width:30em;color:#f4dfe2;font-weight:300;font-size:1.05rem}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.fita{height:14px;background:repeating-linear-gradient(90deg,var(--cereja) 0 28px,var(--creme) 28px 56px)}
+.faixa{background:var(--rosa);color:var(--vinho);padding:30px var(--m);text-align:center}
+.faixa b{font-family:'Cherry Swash';font-size:3.2rem;display:block;line-height:1}
+.faixa span{font-weight:500}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(2rem,8vw,3.2rem);margin-bottom:12px}
+.vit .sub{max-width:34em;margin:0 0 36px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+.card{background:#fff;box-shadow:10px 10px 0 var(--rosa);border:2px solid var(--vinho)}
+.card .pic{overflow:hidden}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card .in{padding:24px 22px 28px}
+.card h3{font-size:1.7rem;margin-bottom:8px}
+.card p{margin:0 0 18px;color:#5a3a40}
+/* casa */
+.casa{background:var(--vinho);color:var(--creme)}
+.casa .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.casa img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.casa p{color:#f4dfe2;font-weight:300}
+.frase{background:var(--cereja);color:#fff;padding:84px var(--m);text-align:center}
+.frase p{font-family:'Cherry Swash';font-size:clamp(1.8rem,7.5vw,3.4rem);line-height:1.2;margin:0 auto;max-width:18em}
+/* galeria */
+.gal .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.gal .g .l{grid-column:span 2}.gal .g .l img{aspect-ratio:4/3}
+/* dep */
+.dep{background:var(--rosa)}
+.dep blockquote{margin:24px 0 0;background:var(--creme);padding:26px 22px;border-left:8px solid var(--cereja)}
+.dep blockquote p{margin:0 0 12px;white-space:pre-line}
+.dep cite{font-style:normal;font-weight:600;color:var(--cereja)}
+/* pedido */
+.ped{background:var(--vinho);color:var(--creme)}
+.ped form{background:var(--creme);color:var(--tinta);padding:28px 22px;margin-top:24px;max-width:640px}
+.ped fieldset{border:0;padding:0;margin:0 0 18px}
+.ped legend{font-weight:600;margin-bottom:10px}
+.ped fieldset label{display:block;padding:12px 14px;border:2px solid var(--vinho);margin-bottom:8px;cursor:pointer}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--cereja);color:#fff;border-color:var(--cereja)}
+.ped fieldset label:has(:focus-visible){outline:3px solid var(--oliva);outline-offset:2px}
+.ped input[type=text]{width:100%;padding:12px;border:2px solid var(--vinho);font:inherit;margin:6px 0 16px}
+.ped [data-msg]{background:#fff;padding:12px;border-left:5px solid var(--oliva);font-size:.95rem}
+.ped .btn{display:block;text-align:center}
+/* duvidas */
+details{border-bottom:2px solid var(--vinho);padding:18px 0}
+summary{font-weight:600;cursor:pointer;font-size:1.05rem}
+details p{margin:10px 0 0}
+/* horario */
+.hor{background:var(--rosa)}
+.hor ul{list-style:none;padding:0;margin:20px 0 0}
+.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--vinho)}
+.hor address{font-style:normal;margin-top:24px;font-weight:500}
+footer{background:var(--vinho);color:#f4dfe2;padding:36px var(--m) 120px;text-align:center;font-size:.9rem}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:860px){
+ section{padding:110px 40px}
+ .topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:88vh}
+ .topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto}
+ .topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 60px}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .casa .grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+ .gal .g{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .g .l{grid-column:span 2}
+ .fixo{display:none}
+}
+</style></head><body>
+<nav><b>Maria Cereja</b><a class="btn" data-btn data-botao-topo href="#pedido">Fazer pedido</a></nav>
+<header class="topo">
+ <div class="foto"><img src="img/bolo-topo.jpg" alt="Bolo decorado com cerejas e laços, escrito Happy Birthday" width="1079" height="1700"></div>
+ <div class="tx">
+  <p class="rot" data-abre="0" style="color:var(--rosa)">Confeitaria e cafeteria · Cascavel</p>
+  <h1 data-abre="1">Doce com <em>cereja</em> em cima.</h1>
+  <p data-abre="2">Bolos decorados, docinhos e sobremesas na casa rosa da Rua Riachuelo. Veja o que tem e peça pelo WhatsApp.</p>
+  <div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn alt" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="fita"></div>
+<div class="faixa"><b>4,7</b><span>nota no Google · 251 avaliações</span></div>
+<section class="vit" id="vitrine"><div class="w">
+ <p class="rot">Vitrine</p><h2>O que sai da Maria Cereja</h2>
+ <p class="sub">Alguns dos doces que a casa mostra. Para saber valores e o que tem hoje, é só chamar.</p>
+ <div class="cards">
+  <article class="card" data-entra="sobe"><div class="pic"><img src="img/bolo.jpg" alt="Bolo decorado com cerejas e laços" loading="lazy" width="900" height="1100"></div><div class="in"><h3>Bolo decorado</h3><p>Cerejas, laços e lettering no topo, com a cara da casa.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5545999315779?text=Oi%2C%20Maria%20Cereja!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bolo%20decorado.">Pedir no WhatsApp</a></div></article>
+  <article class="card"><div class="pic"><img src="img/docinhos.jpg" alt="Docinhos redondos em forminhas sobre tábua de madeira" loading="lazy" width="1100" height="1300"></div><div class="in"><h3>Docinhos</h3><p>Redondinhos, na forminha, com a casquinha dourada.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5545999315779?text=Oi%2C%20Maria%20Cereja!%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20docinhos.">Pedir no WhatsApp</a></div></article>
+  <article class="card"><div class="pic"><img src="img/copo.jpg" alt="Sobremesa em camadas no copo, com cereja no topo" loading="lazy" width="1100" height="1300"></div><div class="in"><h3>Sobremesa no copo</h3><p>Camadas no copo e uma cereja para fechar.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5545999315779?text=Oi%2C%20Maria%20Cereja!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20sobremesa%20no%20copo.">Pedir no WhatsApp</a></div></article>
+  <article class="card"><div class="pic"><img src="img/ursinho.jpg" alt="Sobremesa em formato de ursinho em prato branco" loading="lazy" width="1100" height="1200"></div><div class="in"><h3>Sobremesa de ursinho</h3><p>Um ursinho de sobremesa, servido no prato.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5545999315779?text=Oi%2C%20Maria%20Cereja!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20sobremesa%20de%20ursinho.">Pedir no WhatsApp</a></div></article>
+ </div>
+</div></section>
+<div class="fita"></div>
+<section class="casa esc"><div class="w">
+ <p class="rot">A casa</p><h2>Uma casa rosa no Centro</h2>
+ <p style="max-width:34em;margin:0 0 32px">Casa de madeira na Rua Riachuelo, 2160, com mesas no jardim. Tem estacionamento próprio, como contam os clientes.</p>
+ <div class="grid"><div data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Fachada rosa da Maria Cereja com rampa de entrada" loading="lazy" width="1100" height="1250"></div></div>
+ <div data-entra="foto"><div class="pic"><img src="img/jardim.jpg" alt="Mesas com almofadas turquesa no jardim da casa" loading="lazy" width="1100" height="1250"></div></div></div>
+</div></section>
+<div class="frase"><p data-palavras>Cereja, laço e casa rosa: é só olhar para reconhecer.</p></div>
+<section class="gal"><div class="w">
+ <p class="rot">Galeria</p><h2>De pertinho</h2>
+ <div class="g">
+  <div class="l"><img src="img/letra.jpg" alt="Lettering vermelho no topo do bolo" loading="lazy"></div>
+  <img src="img/docinho1.jpg" alt="Docinho dourado na forminha" loading="lazy">
+  <img src="img/copo-topo.jpg" alt="Topo da sobremesa no copo com cereja" loading="lazy">
+  <img src="img/laco.jpg" alt="Laço e cerejas pintadas na lateral do bolo" loading="lazy">
+  <img src="img/urso-rosto.jpg" alt="Rosto do ursinho de sobremesa" loading="lazy">
+  <div class="l"><img src="img/letreiro.jpg" alt="Letreiro da Maria Cereja na fachada" loading="lazy"></div>
+  <div class="l"><img src="img/mesas.jpg" alt="Mesas no piso de tijolinho" loading="lazy"></div>
+ </div>
+</div></section>
+<section class="dep"><div class="w">
+ <p class="rot">Quem foi</p><h2>Quem deu 5 estrelas</h2>
+ <blockquote><p>Simplesmente maravilhoso!!! Melhores doces de Cascavel! Além de deliciosos nota 1000 na apresentação! O lugar é uma delícia para uma tarde com os amigos e além disso, o atendimento nota 10 tb!!! Super indico!</p><cite>Deliane E., no Google</cite></blockquote>
+ <blockquote><p>Um lugar sensacional. Recomendo!
+Já começo elogiando o amplo espaço para estacionamento, que para um local que se encontra no centro, é luxo. Fica nos fundos do estabelecimento de forma mais reservada e segura.
+A edificação é em madeira e somada à decoração, fica um charme a parte, um ambiente muito agradável e aconchegante sem dúvida. O espaço se divide em 3 ambientes aos clientes (mesas): um logo na entrada onde há o atendimento, um espaço na lateral e um externo.
+Com relação ao cardápio não tenho ressalvas, tudo o que já experimentei das vezes que fui, era maravilhoso, tanto no sabor quanto na apresentação. Quanto aos preços, os mesmos são compatíveis com outros locais similares (um valor justo).</p><cite>Rafa T., no Google</cite></blockquote>
+</div></section>
+<section class="ped" id="pedido"><div class="w">
+ <p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2>
+ <form data-pedido="5545999315779" data-oi="Oi, Maria Cereja! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Marque o que você quer</legend>
+   <label><input type="checkbox" value="bolo decorado" checked> Bolo decorado</label>
+   <label><input type="checkbox" value="docinhos"> Docinhos</label>
+   <label><input type="checkbox" value="sobremesa no copo"> Sobremesa no copo</label>
+   <label><input type="checkbox" value="sobremesa de ursinho"> Sobremesa de ursinho</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Maria Cereja! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5545999315779" target="_blank" rel="noopener" style="margin-top:16px">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+<section class="duv"><div class="w">
+ <p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+ <div style="margin-top:20px;max-width:720px">
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima e envie pelo WhatsApp (45) 99931-5779.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores são passados no WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 13h às 19h. Sábado, das 13h às 18h30. Domingo fechado.</p></details>
+ <details><summary>Dá para ir até a casa?</summary><p>Dá sim: Rua Riachuelo, 2160, Centro, Cascavel. Tem estacionamento próprio.</p></details>
+ </div>
+</div></section>
+<section class="hor"><div class="w">
+ <p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2>
+ <ul><li><span>Segunda a sexta</span><b>13:00 – 19:00</b></li><li><span>Sábado</span><b>13:00 – 18:30</b></li><li><span>Domingo</span><b>Fechado</b></li></ul>
+ <address>R. Riachuelo, 2160, Centro<br>Cascavel, PR · 85812-110<br>WhatsApp (45) 99931-5779</address>
+</div></section>
+<footer>Maria Cereja · Confeitaria e cafeteria · Cascavel, PR</footer>
+<a class="btn fixo" id="fixo" data-btn target="_blank" rel="noopener" href="https://wa.me/5545999315779?text=Oi%2C%20Maria%20Cereja!%20Vim%20pelo%20site.">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
